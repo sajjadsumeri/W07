@@ -16,5 +16,6 @@
             <a href="index.php">الصفحة الرئيسية</a>
             <a href="register.php">صفحة التسجيل</a>
             <a href="workshops.php">الورشات</a>
+            <a href="/w07/registrations/list.php">التسجيلات</a>
         </nav>
     </header>
